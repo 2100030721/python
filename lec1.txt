@@ -1,0 +1,48 @@
+#caluclate dmart bill
+#calculate total
+#if that total is less than or euqal to 2000 ayithe then print total
+#if is more than 2k then add 2 percent gst
+snacks=int(input())
+silk=int(input())
+dry=int(input())
+cloths=int(input())
+drinks=int(input())
+sarukulu=int(input())
+total=snacks+silk+dry+drinks+cloths+sarukulu
+print(total)
+if(total<=2000):
+    print(total)
+else:
+    gst=0.02*total
+    print(gst)
+    print(total+gst)
+
+
+
+
+#2021
+#sum of first 2digits  ==>2+0==>2
+#product of last 2 digits  ==>2*1==>2
+#if sum is euqls to peoduct then this 2021 is said to be ur number
+#or naveen number
+num=int(input()) #1234
+first=num//100 #12
+last=num%100 #34
+ff=first//10  #1
+fl=first%10 #2
+lf=last//10  #3
+ll=last%10 #4
+if((ff+fl)==(lf*ll)):
+    print("its ur number")
+else:
+    print("na n umber")
+
+
+
+#caculate ola cab bill
+0 to 10km--->per km 10 rupee
+11-20km==>12 rupee
+12-->100+24==>124
+21- 30-->15 rupeee
+30+==>20
+
